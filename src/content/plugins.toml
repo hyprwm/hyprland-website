@@ -105,6 +105,12 @@ tagline  = "Continuous modifier-scroll screen zoom"
 # Layout
 
 [[plugins]]
+name     = "Hyprflip"
+url      = "https://github.com/nocstah/hyprflip"
+category = "Layout"
+tagline  = "Flip two-sided windows"
+
+[[plugins]]
 name     = "hyprNStack"
 url      = "https://github.com/zakk4223/hyprNStack"
 category = "Layout"
