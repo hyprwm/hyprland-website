@@ -1,11 +1,11 @@
 <script>
 	import DiscordIcon from '~icons/prime/discord'
 	import GithubIcon from '~icons/ri/github-fill'
-	import { accountsLink, discordLink, forumLink } from '$lib/constants'
-	import { forgejoLink } from '$lib/constants'
+	import { accountsLink, discordLink, forumLink } from '#lib/constants.ts'
+	import { forgejoLink } from '#lib/constants.ts'
 	import RssIcon from '~icons/mingcute/rss-fill'
 	import ForgejoIcon from '~icons/fe/git'
-	import Sponsor from '$lib/components/Sponsor.svelte'
+	import Sponsor from '#lib/components/Sponsor.svelte'
 	import sponsors from '../../content/sponsors.json'
 
 	/** @type {[string, string, string, string]} */

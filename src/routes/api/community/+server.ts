@@ -1,7 +1,6 @@
-import { json } from '@sveltejs/kit'
-import amongUsGreenImage from '$lib/images/amongus/green.webp'
+import amongUsGreenImage from '#lib/images/amongus/green.webp'
 import profiles from '../../../content/profiles.json'
-import type { CommunityProfile } from '$lib/Types'
+import type { CommunityProfile } from '#lib/Types.ts'
 
 const extraProfiles: CommunityProfile[] = [
 	{
@@ -47,7 +46,7 @@ export async function GET() {
 		}))
 		.sort(({ size: a }, { size: b }) => b - a)
 
-	return json(allProfiles)
+	return Response.json(allProfiles)
 }
 
 export const prerender = true

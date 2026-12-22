@@ -1,10 +1,10 @@
 <script lang="ts">
-	import TitlePre from '$lib/components/Title/TitlePre.svelte'
-	import Title from '$lib/components/Title/TitleWrapper.svelte'
-	import Sponsor from '$lib/components/Sponsor.svelte'
+	import TitlePre from '#lib/components/Title/TitlePre.svelte'
+	import Title from '#lib/components/Title/TitleWrapper.svelte'
+	import Sponsor from '#lib/components/Sponsor.svelte'
 	import type { SponsorsRanked } from '../api/sponsors/+server'
-	import TitleHeading from '$lib/components/Title/TitleHeading.svelte'
-	import PatternBackground from '$lib/PatternBackground.svelte'
+	import TitleHeading from '#lib/components/Title/TitleHeading.svelte'
+	import PatternBackground from '#lib/PatternBackground.svelte'
 
 	export let sponsors: SponsorsRanked
 	$: exclusiveSponsor = sponsors.diamond[0]

@@ -1,17 +1,18 @@
 <script lang="ts">
-	import { navigating, page } from '$app/stores'
+	import { page } from '$app/state'
+	import { beforeNavigate } from '$app/navigation'
 	import GithubIcon from '~icons/ri/github-fill'
 	import DiscordIcon from '~icons/prime/discord'
 	import ForgejoIcon from '~icons/fe/git'
 	import MenuIcon from '~icons/mingcute/menu-line'
 	import CloseIcon from '~icons/mingcute/close-line'
-	import HyprlandLogo from '$lib/images/logos/HyprlandLogo.svelte'
-	import { discordLink } from '$lib/constants'
-	import { forgejoLink } from '$lib/constants'
+	import HyprlandLogo from '#lib/images/logos/HyprlandLogo.svelte'
+	import { discordLink } from '#lib/constants.ts'
+	import { forgejoLink } from '#lib/constants.ts'
 
 	let isExpanded = false
 
-	$: if ($navigating) isExpanded = false
+	beforeNavigate(() => (isExpanded = false))
 
 	function toggleExpanded() {
 		isExpanded = !isExpanded
@@ -60,13 +61,13 @@
 			<li>
 				<a href="https://account.hypr.land">Account</a>
 			</li>
-			<li aria-current={$page.url.pathname === '/about' ? 'page' : undefined}>
+			<li aria-current={page.url.pathname === '/about' ? 'page' : undefined}>
 				<a href="/hall_of_fame">Hall of fame</a>
 			</li>
-			<li aria-current={$page.url.pathname === '/news' ? 'page' : undefined}>
+			<li aria-current={page.url.pathname === '/news' ? 'page' : undefined}>
 				<a href="/news">News</a>
 			</li>
-			<li aria-current={$page.url.pathname === '/plugins' ? 'page' : undefined}>
+			<li aria-current={page.url.pathname === '/plugins' ? 'page' : undefined}>
 				<a href="/plugins">Plugins</a>
 			</li>
 		</ul>
@@ -99,7 +100,7 @@
 		</ul>
 
 		<ul class="flex gap-4">
-			<li aria-current={$page.url.pathname === '/support' ? 'page' : undefined}>
+			<li aria-current={page.url.pathname === '/support' ? 'page' : undefined}>
 				<a
 					class="inline-block rounded-full px-4 py-2 outline outline-cyan-500 hover:outline-cyan-200"
 					href="/support">Support us</a

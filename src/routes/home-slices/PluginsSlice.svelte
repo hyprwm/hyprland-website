@@ -1,16 +1,16 @@
 <script>
-	import PatternBackground from '$lib/PatternBackground.svelte'
+	import PatternBackground from '#lib/PatternBackground.svelte'
 	import IconPlugin from '~icons/mingcute/plugin-2-line'
 	import IconIpc from '~icons/mingcute/hexagon-line'
 	import IconLinkOut from '~icons/mingcute/external-link-line'
 	import IconSlideLeft from '~icons/mingcute/align-arrow-left-line'
 	import clsx from 'clsx'
-	import Video from '$lib/components/Video.svelte'
-	import { animateIn } from '$lib/Helper.ts'
+	import Video from '#lib/components/Video.svelte'
+	import { animateIn } from '#lib/Helper.ts'
 	import { Subject, debounceTime, map, tap, throttle, throttleTime } from 'rxjs'
 	import { onMount } from 'svelte'
 	import { fade } from 'svelte/transition'
-	import Button from '$lib/components/Button.svelte'
+	import Button from '#lib/components/Button.svelte'
 
 	/** @type {HTMLVideoElement[]}*/
 	const videos = []

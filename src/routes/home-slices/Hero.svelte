@@ -1,10 +1,10 @@
 <script>
-	import { getIsMobile } from '$lib/Helper.ts'
-	import Button from '$lib/components/Button.svelte'
+	import { getIsMobile } from '#lib/Helper.ts'
+	import Button from '#lib/components/Button.svelte'
 	import { onMount } from 'svelte'
 	import { inview } from 'svelte-inview'
 	import HeroBackground from './HeroBackground.svelte'
-	import HyprlandLogo from '$lib/images/logos/HyprlandLogo.svelte'
+	import HyprlandLogo from '#lib/images/logos/HyprlandLogo.svelte'
 
 	export let backgroundData
 

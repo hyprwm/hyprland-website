@@ -1,7 +1,7 @@
 <script>
-	import TitleHeading from '$lib/components/Title/TitleHeading.svelte'
-	import TitleSubtile from '$lib/components/Title/TitleSubtile.svelte'
-	import Title from '$lib/components/Title/TitleWrapper.svelte'
+	import TitleHeading from '#lib/components/Title/TitleHeading.svelte'
+	import TitleSubtile from '#lib/components/Title/TitleSubtile.svelte'
+	import Title from '#lib/components/Title/TitleWrapper.svelte'
 	import Contest from './Contest.svelte'
 	import FamedRice from './FamedRice.svelte'
 

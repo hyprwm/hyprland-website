@@ -83,7 +83,7 @@ export function animateIn(
 
 	return {
 		destroy: () => {
-			observer.destroy()
+			observer.destroy?.()
 			clearTimeout(timeoutId)
 		}
 	}

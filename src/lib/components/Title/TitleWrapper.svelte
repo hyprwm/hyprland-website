@@ -1,5 +1,5 @@
 <script>
-	import { animateIn, cn } from '$lib/Helper.ts'
+	import { animateIn, cn } from '#lib/Helper.ts'
 
 	/** @type { 'left' | 'right' | 'center'} */
 	export let align = 'center'

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { cn } from '$lib/Helper'
+	import { cn } from '#lib/Helper.ts'
 	import type { Sponsor } from '../../routes/api/sponsors/+server'
 	import Clickable from './Clickable.svelte'
 

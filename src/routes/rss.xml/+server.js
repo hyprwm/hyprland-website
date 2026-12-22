@@ -1,4 +1,4 @@
-import { getNews } from '$lib/posts'
+import { getNews } from '#lib/posts.js'
 
 const siteURL = 'https://hypr.land'
 const siteTitle = 'Hyprland'

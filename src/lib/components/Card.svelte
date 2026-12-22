@@ -1,9 +1,9 @@
 <script>
 	import clsx from 'clsx'
 	import { getContext, onMount } from 'svelte'
-	import { cardsContext } from '$lib/components/CardsContainer.svelte'
+	import { cardsContext } from '#lib/components/CardsContainer.svelte'
 	import { spring } from 'svelte/motion'
-	import { getIsMobile } from '$lib/Helper.ts'
+	import { getIsMobile } from '#lib/Helper.ts'
 	/** @type {'cyan' | 'purple'}*/
 	export let color = 'cyan'
 	/** @type {number | number}*/

@@ -1,16 +1,16 @@
 <script>
-	import { animateIn } from '$lib/Helper.ts'
-	import archLogo from '$lib/images/logos/arch.svg'
-	import nixLogo from '$lib/images/logos/nixos.svg'
-	import bsdLogo from '$lib/images/logos/freebsd.svg'
-	import suseLogo from '$lib/images/logos/opensuse.svg'
+	import { animateIn } from '#lib/Helper.ts'
+	import archLogo from '#lib/images/logos/arch.svg'
+	import nixLogo from '#lib/images/logos/nixos.svg'
+	import bsdLogo from '#lib/images/logos/freebsd.svg'
+	import suseLogo from '#lib/images/logos/opensuse.svg'
 	import DistroOption from './DistroOption.svelte'
-	import Button from '$lib/components/Button.svelte'
-	import Title from '$lib/components/Title/TitleWrapper.svelte'
-	import amongus from '$lib/images/amongus/green.webp'
-	import CommandButton from '$lib/components/CommandButton.svelte'
-	import TitleHeading from '$lib/components/Title/TitleHeading.svelte'
-	import TitleSubtile from '$lib/components/Title/TitleSubtile.svelte'
+	import Button from '#lib/components/Button.svelte'
+	import Title from '#lib/components/Title/TitleWrapper.svelte'
+	import amongus from '#lib/images/amongus/green.webp'
+	import CommandButton from '#lib/components/CommandButton.svelte'
+	import TitleHeading from '#lib/components/Title/TitleHeading.svelte'
+	import TitleSubtile from '#lib/components/Title/TitleSubtile.svelte'
 </script>
 
 <section class="pb-6">

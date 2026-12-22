@@ -1,6 +1,6 @@
 <script>
 	import ActiveGitIcon from '~icons/gg/git-branch'
-	import VaxryImage from '$lib/images/vaxry-github.webp'
+	import VaxryImage from '#lib/images/vaxry-github.webp'
 
 	import {
 		Subject,
@@ -17,10 +17,10 @@
 		first,
 		take
 	} from 'rxjs'
-	import GitTile from '$lib/components/GitTile.svelte'
-	import { lerp } from '$lib/Helper.ts'
+	import GitTile from '#lib/components/GitTile.svelte'
+	import { lerp } from '#lib/Helper.ts'
 	import { cubicInOut, expoInOut } from 'svelte/easing'
-	import DiscordProfilePicture from '$lib/components/DiscordProfilePicture.svelte'
+	import DiscordProfilePicture from '#lib/components/DiscordProfilePicture.svelte'
 	import { setContext } from 'svelte'
 
 	const click$ = new Subject()

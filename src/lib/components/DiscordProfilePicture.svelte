@@ -2,7 +2,7 @@
 	import clsx from 'clsx'
 	import { createEventDispatcher, onDestroy, onMount } from 'svelte'
 	import { spring, type Spring } from 'svelte/motion'
-	import { convertStoreToObservable, lerp } from '$lib/Helper'
+	import { convertStoreToObservable, lerp } from '#lib/Helper.ts'
 	import { inview } from 'svelte-inview'
 	import { throttleTime } from 'rxjs'
 	import type { Interactable } from '@interactjs/types/index'
@@ -55,8 +55,8 @@
 	let interactionjs: Interactable
 
 	function onViewEnter() {
-		// @ts-ignore
-		if (imageElement?.__error) return
+		// Image failed to load
+		if (imageElement?.complete && imageElement.naturalWidth === 0) return
 		if (!imageElement || !element) return
 
 		setTimeout(
@@ -167,10 +167,6 @@
 				crossorigin="anonymous"
 				width={size}
 				height={size}
-				{...{
-					/* @ts-ignore */
-				}}
-				onerror="this.__error = true"
 				{style}
 			/>
 			<slot />

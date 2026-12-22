@@ -1,10 +1,10 @@
 <script>
-	import LogoPng from '$lib/images/logos/HyprlandLogo.png'
-	import Title from '$lib/components/Title/TitleWrapper.svelte'
-	import NewsThumb from '$lib/components/news-thumb.svelte'
+	import LogoPng from '#lib/images/logos/HyprlandLogo.png'
+	import Title from '#lib/components/Title/TitleWrapper.svelte'
+	import NewsThumb from '#lib/components/news-thumb.svelte'
 	import { onDestroy, onMount } from 'svelte'
-	import TitleSubtile from '$lib/components/Title/TitleSubtile.svelte'
-	import TitleHeading from '$lib/components/Title/TitleHeading.svelte'
+	import TitleSubtile from '#lib/components/Title/TitleSubtile.svelte'
+	import TitleHeading from '#lib/components/Title/TitleHeading.svelte'
 
 	export let data
 

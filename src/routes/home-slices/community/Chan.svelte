@@ -1,5 +1,5 @@
 <script lang="ts">
-	import DiscordProfilePicture from '$lib/components/DiscordProfilePicture.svelte'
+	import DiscordProfilePicture from '#lib/components/DiscordProfilePicture.svelte'
 
 	export let biggestSize: number
 	export let getRestrictionElement: (() => HTMLElement) | undefined = undefined

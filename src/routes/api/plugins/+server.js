@@ -1,4 +1,3 @@
-import { json } from '@sveltejs/kit'
 import path from 'path'
 import { parse } from 'smol-toml'
 import { readFile } from 'node:fs/promises'
@@ -18,5 +17,5 @@ async function getPlugins() {
 
 export async function GET() {
 	const news = await getPlugins()
-	return json(news)
+	return Response.json(news)
 }

@@ -1,14 +1,14 @@
 <script>
-	import Title from '$lib/components/Title/TitleWrapper.svelte'
-	import CardsContainer from '$lib/components/CardsContainer.svelte'
+	import Title from '#lib/components/Title/TitleWrapper.svelte'
+	import CardsContainer from '#lib/components/CardsContainer.svelte'
 	import PluginCard from './PluginCard.svelte'
 	import clsx from 'clsx'
 	import * as R from 'remeda'
-	import { getGeneratedPath } from '$lib/Helper.ts'
-	import TitleSubtile from '$lib/components/Title/TitleSubtile.svelte'
-	import TitlePre from '$lib/components/Title/TitlePre.svelte'
-	import TitleHeading from '$lib/components/Title/TitleHeading.svelte'
-	import Button from '$lib/components/Button.svelte'
+	import { getGeneratedPath } from '#lib/Helper.ts'
+	import TitleSubtile from '#lib/components/Title/TitleSubtile.svelte'
+	import TitlePre from '#lib/components/Title/TitlePre.svelte'
+	import TitleHeading from '#lib/components/Title/TitleHeading.svelte'
+	import Button from '#lib/components/Button.svelte'
 
 	export let data
 

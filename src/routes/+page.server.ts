@@ -1,5 +1,5 @@
 import baseColors from 'tailwindcss/colors'
-import type { CommunityProfile } from '$lib/Types'
+import type { CommunityProfile } from '#lib/Types.ts'
 import type { SponsorsRanked } from './api/sponsors/+server.js'
 
 export const load = async ({ fetch }) => ({

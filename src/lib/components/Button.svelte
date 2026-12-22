@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { cn } from '$lib/Helper'
+	import { cn } from '#lib/Helper.ts'
 
 	export let size: 'md' | 'lg' | 'xl' = 'md'
 	export let type: 'primary' | 'outline' | 'fancyOutline' = 'primary'

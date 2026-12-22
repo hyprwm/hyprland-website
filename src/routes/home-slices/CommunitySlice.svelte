@@ -1,14 +1,14 @@
 <script lang="ts">
-	import Button from '$lib/components/Button.svelte'
+	import Button from '#lib/components/Button.svelte'
 	import DiscordIcon from '~icons/prime/discord'
-	import DiscordProfilePicture from '$lib/components/DiscordProfilePicture.svelte'
-	import Title from '$lib/components/Title/TitleWrapper.svelte'
-	import background from '$lib/images/community-bg.webp'
-	import { discordLink } from '$lib/constants'
-	import TitleHeading from '$lib/components/Title/TitleHeading.svelte'
-	import TitleSubtile from '$lib/components/Title/TitleSubtile.svelte'
+	import DiscordProfilePicture from '#lib/components/DiscordProfilePicture.svelte'
+	import Title from '#lib/components/Title/TitleWrapper.svelte'
+	import background from '#lib/images/community-bg.webp'
+	import { discordLink } from '#lib/constants.ts'
+	import TitleHeading from '#lib/components/Title/TitleHeading.svelte'
+	import TitleSubtile from '#lib/components/Title/TitleSubtile.svelte'
 	import Chan from './community/Chan.svelte'
-	import type { CommunityProfile } from '$lib/Types'
+	import type { CommunityProfile } from '#lib/Types.ts'
 
 	export let communityProfiles: readonly CommunityProfile[]
 

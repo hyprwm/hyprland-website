@@ -1,8 +1,8 @@
 <script lang="ts">
-	import Title from '$lib/components/Title/TitleWrapper.svelte'
-	import TitlePre from '$lib/components/Title/TitlePre.svelte'
-	import TitleHeading from '$lib/components/Title/TitleHeading.svelte'
-	import Button from '$lib/components/Button.svelte'
+	import Title from '#lib/components/Title/TitleWrapper.svelte'
+	import TitlePre from '#lib/components/Title/TitlePre.svelte'
+	import TitleHeading from '#lib/components/Title/TitleHeading.svelte'
+	import Button from '#lib/components/Button.svelte'
 	import CloseIcon from '~icons/mingcute/close-line'
 
 	let kofiModal: HTMLDialogElement | undefined

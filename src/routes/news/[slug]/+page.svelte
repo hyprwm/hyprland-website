@@ -1,8 +1,8 @@
 <script>
-	import { formatDate } from '$lib/Helper'
-	import TitleHeading from '$lib/components/Title/TitleHeading.svelte'
-	import Title from '$lib/components/Title/TitleWrapper.svelte'
-	import NewsThumb from '$lib/components/news-thumb.svelte'
+	import { formatDate } from '#lib/Helper.ts'
+	import TitleHeading from '#lib/components/Title/TitleHeading.svelte'
+	import Title from '#lib/components/Title/TitleWrapper.svelte'
+	import NewsThumb from '#lib/components/news-thumb.svelte'
 	import clsx from 'clsx'
 
 	export let data

@@ -1,13 +1,13 @@
 <script lang="ts">
-	import { createThresholdStream, lerp, preloadImage } from '$lib/Helper'
-	import DiscordProfilePicture from '$lib/components/DiscordProfilePicture.svelte'
+	import { createThresholdStream, lerp, preloadImage } from '#lib/Helper.ts'
+	import DiscordProfilePicture from '#lib/components/DiscordProfilePicture.svelte'
 	import { Subject, filter, first, map, merge, of, startWith, switchMap, timer } from 'rxjs'
 	import { onDestroy } from 'svelte'
 
 	export let biggestSize: number
 	export let getRestrictionElement: (() => HTMLElement) | undefined = undefined
 
-	const thePozArmy = Object.values(import.meta.glob('$lib/images/poz/*', { eager: true })).map(
+	const thePozArmy = Object.values(import.meta.glob('#lib/images/poz/*', { eager: true })).map(
 		(x) => x.default as string
 	)
 

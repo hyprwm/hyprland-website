@@ -1,4 +1,3 @@
-import { json } from '@sveltejs/kit'
 import sponsors from '../../../content/sponsors.json'
 
 export type Sponsor = {
@@ -20,7 +19,7 @@ export type SponsorsRanked = Readonly<{
 }>
 
 export async function GET() {
-	return json(sponsors)
+	return Response.json(sponsors)
 }
 
 export const prerender = true

@@ -1,6 +1,6 @@
 <script>
-	import { getGeneratedPath, trimText } from '$lib/Helper.ts'
-	import Card from '$lib/components/Card.svelte'
+	import { getGeneratedPath, trimText } from '#lib/Helper.ts'
+	import Card from '#lib/components/Card.svelte'
 	import clsx from 'clsx'
 	import Tag from './Tag.svelte'
 

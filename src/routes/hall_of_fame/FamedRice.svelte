@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { getGeneratedPath } from '$lib/Helper'
+	import { getGeneratedPath } from '#lib/Helper.ts'
 	import IconLinkOut from '~icons/tabler/external-link'
 	import PlayIconFill from '~icons/mingcute/play-fill'
 	import PlayIconOutline from '~icons/mingcute/play-line'

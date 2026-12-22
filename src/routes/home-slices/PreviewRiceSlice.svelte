@@ -1,6 +1,6 @@
 <script>
 	import { inview } from 'svelte-inview'
-	import Video from '$lib/components/Video.svelte'
+	import Video from '#lib/components/Video.svelte'
 	import { onMount } from 'svelte'
 
 	/** @type HTMLVideoElement */
