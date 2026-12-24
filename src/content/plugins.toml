@@ -233,3 +233,9 @@ name     = "hypr-hot-edge"
 url      = "https://github.com/claychinasky/hypr-hot-edge"
 category = "Miscellaneous"
 tagline  = "Hot Edge Side Panel Like Workspaces"
+
+[[plugins]]
+name     = "hymonad"
+url      = "https://codeberg.org/Schievel/hymonad"
+category = "Quality of Life"
+tagline  = "Xmonad-like workspace behavior"
