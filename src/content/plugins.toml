@@ -212,6 +212,12 @@ url      = "https://github.com/zaregototsukai/hyprliquid"
 category = "Design"
 tagline  = "Liquid Glass and more"
 
+[[plugins]]
+name     = "hyprbolic"
+url      = "https://github.com/plumsirawit/hyprbolic"
+category = "Design"
+tagline  = "A hyperbolic variant of the original hyprexpo"
+
 # Miscellaneous
 
 [[plugins]]
