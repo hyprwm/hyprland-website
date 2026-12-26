@@ -122,6 +122,11 @@ url      = "https://github.com/zakk4223/hyprRiver"
 category = "Layout"
 tagline  = "River layouts, on Hyprland"
 
+name     = "hyprland-vdm"
+url      = "https://github.com/DavBoot01/hyprland-vdm"
+category = "Layout"
+tagline  = "Virtual desktops across monitors, with monitor profiles"
+
 # Design
 
 [[plugins]]
