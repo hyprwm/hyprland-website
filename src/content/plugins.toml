@@ -233,3 +233,9 @@ name     = "hypr-hot-edge"
 url      = "https://github.com/claychinasky/hypr-hot-edge"
 category = "Miscellaneous"
 tagline  = "Hot Edge Side Panel Like Workspaces"
+
+[[plugins]]
+name     = "hypr-canvas"
+url      = "https://github.com/abdallah7absa/hypr-canvas"
+category = "Layout"
+tagline  = "Infinite canvas for your windows"
