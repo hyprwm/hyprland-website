@@ -233,3 +233,10 @@ name     = "hypr-hot-edge"
 url      = "https://github.com/claychinasky/hypr-hot-edge"
 category = "Miscellaneous"
 tagline  = "Hot Edge Side Panel Like Workspaces"
+
+[[plugins]]
+name     = "hyprland-papers"
+url      = "https://codeberg.org/Schievel/hyprland-papers"
+category = "Quality of Life"
+tagline  = "Wallpapers per workspace and monitor"
+logo     = "/plugins-data/logos/hyprland-papers-logo.png"
