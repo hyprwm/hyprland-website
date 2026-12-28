@@ -212,6 +212,13 @@ url      = "https://github.com/zaregototsukai/hyprliquid"
 category = "Design"
 tagline  = "Liquid Glass and more"
 
+[[plugins]]
+name     = "Hyprshapes"
+url      = "https://github.com/taksyon/hyprshapes"
+category = "Design"
+tagline  = "Shaped windows in Hyprland"
+logo     = "/plugins-data/logos/hyprshapes-logo.svg"
+
 # Miscellaneous
 
 [[plugins]]
